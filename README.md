@@ -97,4 +97,4 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-Made by Nada Hantouli - Senior QA Engineer.
+Made by Nada Hantouli - Senior QA Engineer. https://www.linkedin.com/in/nada-hantouli-9b759965/
